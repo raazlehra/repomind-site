@@ -16,11 +16,19 @@
       content="Lehraz Atlas Free — open-source, local-first repository intelligence, code context, dependency analysis and test-impact planning for developers and AI coding agents."
     />
     <meta property="og:site_name" content="Lehraz Atlas Free" />
+    <meta
+      property="og:image"
+      content="https://raazlehra.github.io/repomind-site/assets/social-preview.png"
+    />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Lehraz Atlas Free" />
     <meta
       name="twitter:description"
       content="Lehraz Atlas Free — open-source, local-first repository intelligence, code context, dependency analysis and test-impact planning for developers and AI coding agents."
+    />
+    <meta
+      name="twitter:image"
+      content="https://raazlehra.github.io/repomind-site/assets/social-preview.png"
     />
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="assets/site.css" />
@@ -42,7 +50,7 @@
           <a href="#install">Install</a>
           <a href="#design-partners">Design partners</a>
           <a href="#faq">FAQ</a>
-          <a href="https://github.com/raazlehra/Repomind">GitHub</a>
+          <a href="https://github.com/raazlehra/lehraz-atlas">GitHub</a>
         </div>
       </nav>
     </header>
@@ -57,7 +65,7 @@
               Open-source, local-first repository intelligence, code context, dependency analysis, and
               test-impact planning for developers and AI coding agents.
             </p>
-            <p class="hero-kicker">Local-first CLI + MCP · Latest published beta: v2.0.0b13</p>
+            <p class="hero-kicker">Local-first CLI + MCP · Latest published beta: v2.0.0b14</p>
             <p class="hero-text">
               Build a persistent local intelligence index, retrieve bounded and explainable context,
               and inspect evidence-backed test-impact guidance without running repository code.
@@ -65,11 +73,11 @@
             <div class="hero-actions" aria-label="Primary actions">
               <a
                 class="button button-primary"
-                href="https://github.com/raazlehra/Repomind/releases/tag/v2.0.0b13"
+                href="https://github.com/raazlehra/lehraz-atlas/releases/tag/v2.0.0b14"
               >
-                Install v2.0.0b13
+                Install v2.0.0b14
               </a>
-              <a class="button button-secondary" href="https://github.com/raazlehra/Repomind">
+              <a class="button button-secondary" href="https://github.com/raazlehra/lehraz-atlas">
                 View GitHub
               </a>
               <a class="text-link hero-link" href="#test-impact">Explore test impact</a>
@@ -81,21 +89,21 @@
               <div class="terminal-topbar" aria-hidden="true">
                 <span></span><span></span><span></span>
               </div>
-              <pre><code># Published v2.0.0b13 uses `repomind` (`lehraz-atlas` arrives in 2.0.0b14)
-$ repomind init
+              <pre><code># Published v2.0.0b14 (`lehraz-atlas` CLI/MCP + compatible `repomind`)
+$ lehraz-atlas init
 local SQLite index initialized
 
-$ repomind context "trace the authentication flow" --explain
+$ lehraz-atlas context "trace the authentication flow" --explain
 ContextPack: ranked files, symbols, relationships, evidence
 
-$ repomind test-impact --base main --format markdown
+$ lehraz-atlas test-impact --base main --format markdown
 changed areas, related tests, gaps, recommended command data</code></pre>
             </div>
             <div class="local-badges" aria-label="Release properties">
               <span>Open source</span>
               <span>Local-first core</span>
-              <span>CLI + MCP</span>
-              <span>Public beta b13</span>
+              <span>CLI + 12 atlas_* MCP</span>
+              <span>Public beta b14</span>
             </div>
           </div>
         </div>
@@ -161,19 +169,23 @@ changed areas, related tests, gaps, recommended command data</code></pre>
             </article>
             <article class="feature-card">
               <h3>CLI + local MCP</h3>
-              <p>Use the CLI directly or connect supported coding-agent workflows through the local MCP server.</p>
+              <p>Use <code>lehraz-atlas</code> CLI or local <code>lehraz-atlas mcp</code> (12 <code>atlas_*</code> tools), with compatible legacy <code>repomind</code> and <code>repomind_*</code> support.</p>
             </article>
           </div>
 
           <div class="callout-band language-band">
             <div>
-              <p class="eyebrow">Language support</p>
+              <p class="eyebrow">Language and configuration support</p>
               <h3>Strong support where extraction is deepest; conservative support elsewhere.</h3>
               <p>
-                First-class extraction: Python, JavaScript, TypeScript, JSX, and TSX.
-                Conservative fallback structural extraction: Java, Go, Rust, C#, C, and C++.
-                Other recognized files receive basic recognition and are not presented as equal-maturity support.
-                Go dependency-graph extraction, runner integration, and native test selection remain unsupported.
+                First-class local extraction: Python, JavaScript, TypeScript, JSX, and TSX (plus optional
+                <code>[treesitter]</code> spans). Bounded local Go package intelligence: package/import
+                graphs, <code>go.mod</code>/<code>go.work</code>, same-package and external <code>_test</code>
+                selection, and data-only <code>go test</code> recommendations (external/stdlib imports,
+                cgo, and build tags stay explicit/conservative). Bounded configuration intelligence:
+                JSON, JSONL, TOML, XML (hardened subset rejecting DTD/entities), and YAML/YML (safe subset).
+                Conservative fallback structural extraction: Java, Rust, C#, C, and C++; other files receive
+                basic recognition and are not presented as equal-maturity support.
               </p>
             </div>
           </div>
@@ -191,7 +203,7 @@ changed areas, related tests, gaps, recommended command data</code></pre>
             </p>
             <a
               class="button button-secondary"
-              href="https://github.com/raazlehra/Repomind/blob/main/docs/SAMPLE_TEST_IMPACT_REPORT.md"
+              href="https://github.com/raazlehra/lehraz-atlas/blob/main/docs/SAMPLE_TEST_IMPACT_REPORT.md"
             >
               View sanitized sample report
             </a>
@@ -245,7 +257,7 @@ changed areas, related tests, gaps, recommended command data</code></pre>
               <span>24-second test-impact demo (recorded under the RepoMind name) using a controlled synthetic fixture.</span>
               <span class="demo-links">
                 <a href="docs/DEMO.md">Review demo commands</a>
-                <a href="https://github.com/raazlehra/Repomind/blob/main/docs/SAMPLE_TEST_IMPACT_REPORT.md">
+                <a href="https://github.com/raazlehra/lehraz-atlas/blob/main/docs/SAMPLE_TEST_IMPACT_REPORT.md">
                   Read the sanitized sample report
                 </a>
               </span>
@@ -276,7 +288,7 @@ changed areas, related tests, gaps, recommended command data</code></pre>
           </div>
           <p class="source-link">
             Read the canonical technical explanation in the
-            <a href="https://github.com/raazlehra/Repomind/blob/main/docs/HOW_IT_WORKS.md">
+            <a href="https://github.com/raazlehra/lehraz-atlas/blob/main/docs/HOW_IT_WORKS.md">
               Lehraz Atlas Free product repository
             </a>.
           </p>
@@ -287,34 +299,42 @@ changed areas, related tests, gaps, recommended command data</code></pre>
         <div class="section-inner split">
           <div>
             <p class="eyebrow">Install</p>
-            <h2>Current public beta: v2.0.0b13</h2>
+            <h2>Current public beta: v2.0.0b14</h2>
             <p>
               Lehraz Atlas Free is prerelease hardening-beta software. Download the authoritative wheel
               from the exact GitHub Release and follow the product repository’s installation guide.
             </p>
             <p>
-              Published <code>v2.0.0b13</code> uses the <code>repomind</code> CLI and <code>repomind_*</code>
-              MCP tools; the <code>lehraz-atlas</code> CLI and <code>atlas_*</code> MCP tools are part of the
-              upcoming <code>2.0.0b14</code> release and are not present in the <code>b13</code> wheel.
+              Published <code>v2.0.0b14</code> provides the primary <code>lehraz-atlas</code> CLI and
+              <strong>12</strong> <code>atlas_*</code> MCP tools alongside compatible legacy <code>repomind</code>
+              and <code>repomind_*</code> interfaces over the same local <code>.repomind</code> index. Configure MCP clients with:
+              <code>&quot;command&quot;: &quot;C:\\path\\to\\lehraz-atlas.exe&quot;, &quot;args&quot;: [&quot;mcp&quot;]</code>.
             </p>
             <div class="hero-actions" aria-label="Installation links">
               <a
                 class="button button-primary"
-                href="https://github.com/raazlehra/Repomind/releases/tag/v2.0.0b13"
+                href="https://github.com/raazlehra/lehraz-atlas/releases/download/v2.0.0b14/repomind-2.0.0b14-py3-none-any.whl"
               >
-                Open b13 release
+                Download b14 wheel
               </a>
               <a
                 class="button button-secondary"
-                href="https://github.com/raazlehra/Repomind/blob/main/docs/INSTALLATION.md"
+                href="https://github.com/raazlehra/lehraz-atlas/releases/tag/v2.0.0b14"
+              >
+                Open b14 release
+              </a>
+              <a
+                class="text-link hero-link"
+                href="https://github.com/raazlehra/lehraz-atlas/blob/main/docs/INSTALLATION.md"
               >
                 Read installation guide
               </a>
             </div>
             <p class="fine-print">
-              Wheel: <code>repomind-2.0.0b13-py3-none-any.whl</code><br />
-              SHA-256: <code>6152d1fa9761dd55662defe68a77d02cd50e7dd22bc4c013f62a1b7080601bd9</code>.
-              Verify the downloaded wheel before installing; the release includes <code>SHA256SUMS.txt</code>.
+              Wheel: <code>repomind-2.0.0b14-py3-none-any.whl</code><br />
+              SHA-256: <code>78543f62ca09604fa09e6ca833f94c40e4cbba5241ee0f2f612fbd7e775ea83e</code>.<br />
+              Sdist: <code>repomind-2.0.0b14.tar.gz</code> (SHA-256: <code>84e1c064381db56958d83a5858e105a10e3aea322f3979b27503d7ee3f8870f3</code>).<br />
+              Verify downloaded assets against <code>SHA256SUMS.txt</code> before installing.
             </p>
           </div>
           <aside class="warning" aria-label="Important package-name warning">
@@ -338,7 +358,7 @@ changed areas, related tests, gaps, recommended command data</code></pre>
               telemetry or external-AI-API path, does not directly upload source, and does not execute
               recommended repository test commands.
             </p>
-            <a class="button button-secondary" href="https://github.com/raazlehra/Repomind/blob/main/SECURITY.md">
+            <a class="button button-secondary" href="https://github.com/raazlehra/lehraz-atlas/blob/main/SECURITY.md">
               Read the canonical security model
             </a>
           </div>
@@ -417,9 +437,9 @@ changed areas, related tests, gaps, recommended command data</code></pre>
               </p>
             </details>
             <details>
-              <summary>Is b13 stable?</summary>
+              <summary>Is v2.0.0b14 stable?</summary>
               <p>
-                v2.0.0b13 is a prerelease hardening beta, not a production-stability promise. Review the release
+                v2.0.0b14 is a prerelease hardening beta, not a production-stability promise. Review the release
                 notes and use normal care with pre-release developer tooling.
               </p>
             </details>
@@ -427,9 +447,9 @@ changed areas, related tests, gaps, recommended command data</code></pre>
               <summary>How do I install it?</summary>
               <p>
                 Download the wheel from the exact
-                <a href="https://github.com/raazlehra/Repomind/releases/tag/v2.0.0b13">v2.0.0b13 release</a>
+                <a href="https://github.com/raazlehra/lehraz-atlas/releases/tag/v2.0.0b14">v2.0.0b14 release</a>
                 and follow the
-                <a href="https://github.com/raazlehra/Repomind/blob/main/docs/INSTALLATION.md">installation guide</a>.
+                <a href="https://github.com/raazlehra/lehraz-atlas/blob/main/docs/INSTALLATION.md">installation guide</a>.
               </p>
             </details>
             <details>
@@ -439,12 +459,10 @@ changed areas, related tests, gaps, recommended command data</code></pre>
             <details>
               <summary>What platforms and Python versions are release-tested?</summary>
               <p>
-                For b13, Linux CI passed on patched CPython 3.11.18, 3.12.16, and 3.13.18.
-                Windows source tests passed on Python 3.11.9 and 3.13.18, and isolated installed-wheel
-                tests passed on CPython 3.13.18. Linux and Windows base/Tree-sitter installed-wheel
-                CI smokes passed; Windows CI used Python 3.12.10. macOS has not been release-validated,
-                and Python versions beyond the advertised 3.11–3.13 range are not a qualification guarantee.
-                See the <a href="https://github.com/raazlehra/Repomind/releases/tag/v2.0.0b13">b13 release notes</a>
+                For v2.0.0b14, Linux CI and Windows tests passed on Python 3.11, 3.12, and 3.13 across base,
+                <code>[treesitter]</code>, and <code>[watch]</code> smoke environments. macOS has not been
+                release-validated, and Python versions beyond the 3.11–3.13 classifiers are not release-qualified.
+                See the <a href="https://github.com/raazlehra/lehraz-atlas/releases/tag/v2.0.0b14">b14 release notes</a>
                 for validation details and limitations.
               </p>
             </details>
@@ -513,7 +531,7 @@ changed areas, related tests, gaps, recommended command data</code></pre>
           <a href="#install">Install</a>
           <a href="docs/DEMO.md">Demo commands</a>
           <a href="docs/PRIVACY.md">Privacy</a>
-          <a href="https://github.com/raazlehra/Repomind">GitHub</a>
+          <a href="https://github.com/raazlehra/lehraz-atlas">GitHub</a>
         </nav>
       </div>
     </footer>
