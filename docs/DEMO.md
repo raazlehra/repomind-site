@@ -1,6 +1,8 @@
-# RepoMind Demo Commands
+# Lehraz Atlas Free Demo Commands
 
-Use a disposable clone of a public repository or another repository that is safe to show. Let RepoMind report real repository-specific output; do not invent benchmark numbers.
+Use a disposable clone of a public repository or another repository that is safe to show. Let the tool report real repository-specific output; do not invent benchmark numbers.
+
+On the published `v2.0.0b13` wheel, run `repomind` (the `lehraz-atlas` CLI arrives in upcoming `2.0.0b14`):
 
 ```bash
 repomind init
