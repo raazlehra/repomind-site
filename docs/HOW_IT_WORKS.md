@@ -13,4 +13,4 @@ Repository
 
 The source tree remains authoritative. Lehraz Atlas Free output supports discovery, change review, and test planning; it does not replace source inspection or human judgment.
 
-Read the maintained technical explanation in the canonical product documentation: [How Lehraz Atlas Free Works](https://github.com/raazlehra/Repomind/blob/main/docs/HOW_IT_WORKS.md).
+Read the maintained technical explanation in the canonical product documentation: [How Lehraz Atlas Free Works](https://github.com/raazlehra/lehraz-atlas/blob/main/docs/HOW_IT_WORKS.md).

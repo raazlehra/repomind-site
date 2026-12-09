@@ -1,10 +1,10 @@
 blank_issues_enabled: false
 contact_links:
   - name: Lehraz Atlas Free product issues and feedback
-    url: https://github.com/raazlehra/Repomind/issues
+    url: https://github.com/raazlehra/lehraz-atlas/issues
     about: Report product issues or beta feedback in the canonical product repository.
   - name: Report a security vulnerability privately
-    url: https://github.com/raazlehra/Repomind/security/advisories/new
+    url: https://github.com/raazlehra/lehraz-atlas/security/advisories/new
     about: Send security details privately rather than opening a public issue.
   - name: Maintainer GitHub profile
     url: https://github.com/raazlehra
