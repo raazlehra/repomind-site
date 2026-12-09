@@ -1,6 +1,6 @@
-# How RepoMind Works
+# How Lehraz Atlas Free Works
 
-RepoMind follows a local, bounded evidence path:
+**Lehraz Atlas Free** (formerly **RepoMind**) follows a local, bounded evidence path:
 
 ```text
 Repository
@@ -11,6 +11,6 @@ Repository
   -> developer or coding agent
 ```
 
-The source tree remains authoritative. RepoMind output supports discovery, change review, and test planning; it does not replace source inspection or human judgment.
+The source tree remains authoritative. Lehraz Atlas Free output supports discovery, change review, and test planning; it does not replace source inspection or human judgment.
 
-Read the maintained technical explanation in the canonical product documentation: [How RepoMind Works](https://github.com/raazlehra/Repomind/blob/main/docs/HOW_IT_WORKS.md).
+Read the maintained technical explanation in the canonical product documentation: [How Lehraz Atlas Free Works](https://github.com/raazlehra/Repomind/blob/main/docs/HOW_IT_WORKS.md).
